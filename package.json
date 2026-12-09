@@ -62,7 +62,7 @@
     "dev": "npm run develop",
     "serve": "gatsby serve",
     "clean": "gatsby clean && rm -rf node_modules/",
-    "test": "node --test tests/"
+    "test": "node --test \"tests/*.test.js\""
   },
   "repository": {
     "type": "git",
